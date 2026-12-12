@@ -3,15 +3,13 @@
 <h3 align="center">AI & Data Enthusiast</h3>
 <img align="right" alt="coding" width = "300" src="https://github.com/Pooja-0880/Pooja-0880/assets/86490390/31adea8a-0c32-4c3b-8c45-b36445a29d4c" >
 
-- 🔭 I’m currently working on **Credit Risk Score Prediction Project**
+- 🔭 I’m currently working on **LLM Evaluation and Monitoring Project**
 
 - 📝 I regularly write articles on [https://medium.com/@psharma0880](https://medium.com/@psharma0880)
 
-- 💬 Ask me about **Python, SQL, Data Analysis, Machine Learning, Data Visualisation**
+- 💬 Ask me about **Python, SQL, LLMs, GenAI, Agentic AI, Data Analysis, Machine Learning, Data Visualisation**
 
 - 📫 How to reach me **psharma0880@gmail.com**
-
-- 📄 Know about my experiences [http://bit.ly/3zhQaE3](http://bit.ly/3zhQaE3)
 
 - ⚡ Fun fact: **Data analysts are 80% confident in their insights, 80% of the time.**
 
